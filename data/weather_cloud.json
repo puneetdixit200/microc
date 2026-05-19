@@ -1,0 +1,1460 @@
+{
+  "cloud_provider": "Simulated Firebase/ThingSpeak Cloud",
+  "device_id": "SIM-WEATHER-001",
+  "last_sync_utc": "2026-05-19T15:58:28+00:00",
+  "total_records": 80,
+  "latest_reading": {
+    "id": 80,
+    "timestamp": "2026-05-19T15:58:28+00:00",
+    "device_id": "SIM-WEATHER-001",
+    "temperature_c": 38.99,
+    "humidity_percent": 93.02,
+    "pressure_hpa": 970.0,
+    "wind_speed_kmph": 79.1,
+    "rainfall_mm": 4.78,
+    "light_lux": 72230,
+    "air_quality_index": 497,
+    "alerts": [
+      "High Humidity",
+      "Low Pressure",
+      "High Wind",
+      "Poor Air Quality"
+    ]
+  },
+  "readings": [
+    {
+      "id": 1,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 31.1,
+      "humidity_percent": 67.37,
+      "pressure_hpa": 1006.05,
+      "wind_speed_kmph": 15.07,
+      "rainfall_mm": 1.83,
+      "light_lux": 61286,
+      "air_quality_index": 157,
+      "alerts": [
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 31.09,
+      "humidity_percent": 67.23,
+      "pressure_hpa": 1007.85,
+      "wind_speed_kmph": 37.66,
+      "rainfall_mm": 3.29,
+      "light_lux": 75369,
+      "air_quality_index": 154,
+      "alerts": [
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 31.48,
+      "humidity_percent": 73.86,
+      "pressure_hpa": 996.55,
+      "wind_speed_kmph": 37.03,
+      "rainfall_mm": 22.04,
+      "light_lux": 49994,
+      "air_quality_index": 155,
+      "alerts": [
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 32.2,
+      "humidity_percent": 74.52,
+      "pressure_hpa": 995.54,
+      "wind_speed_kmph": 37.97,
+      "rainfall_mm": 12.94,
+      "light_lux": 53845,
+      "air_quality_index": 153,
+      "alerts": [
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 32.13,
+      "humidity_percent": 73.85,
+      "pressure_hpa": 995.88,
+      "wind_speed_kmph": 40.46,
+      "rainfall_mm": 8.55,
+      "light_lux": 93151,
+      "air_quality_index": 153,
+      "alerts": [
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 32.57,
+      "humidity_percent": 73.44,
+      "pressure_hpa": 996.38,
+      "wind_speed_kmph": 42.0,
+      "rainfall_mm": 5.87,
+      "light_lux": 93079,
+      "air_quality_index": 154,
+      "alerts": [
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 33.28,
+      "humidity_percent": 75.16,
+      "pressure_hpa": 997.65,
+      "wind_speed_kmph": 41.39,
+      "rainfall_mm": 5.89,
+      "light_lux": 83970,
+      "air_quality_index": 157,
+      "alerts": [
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 33.49,
+      "humidity_percent": 76.95,
+      "pressure_hpa": 995.61,
+      "wind_speed_kmph": 45.31,
+      "rainfall_mm": 5.37,
+      "light_lux": 103107,
+      "air_quality_index": 161,
+      "alerts": [
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 34.35,
+      "humidity_percent": 76.53,
+      "pressure_hpa": 994.97,
+      "wind_speed_kmph": 43.33,
+      "rainfall_mm": 5.19,
+      "light_lux": 88142,
+      "air_quality_index": 155,
+      "alerts": [
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 34.92,
+      "humidity_percent": 84.6,
+      "pressure_hpa": 984.42,
+      "wind_speed_kmph": 67.37,
+      "rainfall_mm": 22.21,
+      "light_lux": 77653,
+      "air_quality_index": 158,
+      "alerts": [
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 35.23,
+      "humidity_percent": 86.39,
+      "pressure_hpa": 982.93,
+      "wind_speed_kmph": 65.99,
+      "rainfall_mm": 12.59,
+      "light_lux": 75312,
+      "air_quality_index": 243,
+      "alerts": [
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 34.96,
+      "humidity_percent": 92.95,
+      "pressure_hpa": 971.71,
+      "wind_speed_kmph": 63.16,
+      "rainfall_mm": 27.83,
+      "light_lux": 70536,
+      "air_quality_index": 250,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Heavy Rainfall",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 35.89,
+      "humidity_percent": 91.58,
+      "pressure_hpa": 972.79,
+      "wind_speed_kmph": 65.51,
+      "rainfall_mm": 17.1,
+      "light_lux": 85215,
+      "air_quality_index": 258,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 36.91,
+      "humidity_percent": 91.74,
+      "pressure_hpa": 972.18,
+      "wind_speed_kmph": 68.94,
+      "rainfall_mm": 11.38,
+      "light_lux": 79621,
+      "air_quality_index": 254,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 15,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.15,
+      "humidity_percent": 91.3,
+      "pressure_hpa": 974.0,
+      "wind_speed_kmph": 71.88,
+      "rainfall_mm": 8.18,
+      "light_lux": 97558,
+      "air_quality_index": 250,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 16,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.63,
+      "humidity_percent": 93.32,
+      "pressure_hpa": 975.66,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 5.06,
+      "light_lux": 103406,
+      "air_quality_index": 254,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 17,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 38.52,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 977.38,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 3.35,
+      "light_lux": 86173,
+      "air_quality_index": 253,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 18,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 39.19,
+      "humidity_percent": 93.96,
+      "pressure_hpa": 976.56,
+      "wind_speed_kmph": 78.66,
+      "rainfall_mm": 4.68,
+      "light_lux": 92495,
+      "air_quality_index": 262,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 19,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 39.55,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 77.26,
+      "rainfall_mm": 23.03,
+      "light_lux": 71146,
+      "air_quality_index": 270,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 20,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.44,
+      "humidity_percent": 94.4,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 78.21,
+      "rainfall_mm": 13.38,
+      "light_lux": 60288,
+      "air_quality_index": 265,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 21,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.29,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 971.29,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 8.44,
+      "light_lux": 80289,
+      "air_quality_index": 263,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 22,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.46,
+      "humidity_percent": 93.67,
+      "pressure_hpa": 970.16,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 5.75,
+      "light_lux": 86381,
+      "air_quality_index": 263,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 23,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.21,
+      "humidity_percent": 93.94,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 77.11,
+      "rainfall_mm": 5.7,
+      "light_lux": 81066,
+      "air_quality_index": 262,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 24,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.98,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 77.87,
+      "rainfall_mm": 21.83,
+      "light_lux": 42075,
+      "air_quality_index": 265,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 25,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 41.36,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 971.93,
+      "wind_speed_kmph": 76.47,
+      "rainfall_mm": 13.74,
+      "light_lux": 40307,
+      "air_quality_index": 267,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 26,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 42.06,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 972.08,
+      "wind_speed_kmph": 76.75,
+      "rainfall_mm": 8.65,
+      "light_lux": 71403,
+      "air_quality_index": 265,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 27,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 42.76,
+      "humidity_percent": 93.29,
+      "pressure_hpa": 973.34,
+      "wind_speed_kmph": 79.7,
+      "rainfall_mm": 7.6,
+      "light_lux": 58383,
+      "air_quality_index": 261,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 28,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 43.01,
+      "humidity_percent": 94.57,
+      "pressure_hpa": 974.41,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 5.91,
+      "light_lux": 56000,
+      "air_quality_index": 258,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 29,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 43.04,
+      "humidity_percent": 92.66,
+      "pressure_hpa": 972.88,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 4.51,
+      "light_lux": 60085,
+      "air_quality_index": 256,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 30,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 43.57,
+      "humidity_percent": 93.65,
+      "pressure_hpa": 971.53,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 5.07,
+      "light_lux": 60972,
+      "air_quality_index": 261,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 31,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 43.68,
+      "humidity_percent": 93.5,
+      "pressure_hpa": 970.48,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 3.17,
+      "light_lux": 69515,
+      "air_quality_index": 271,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 32,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 42.92,
+      "humidity_percent": 93.4,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 77.96,
+      "rainfall_mm": 2.52,
+      "light_lux": 62787,
+      "air_quality_index": 340,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 33,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 42.06,
+      "humidity_percent": 92.36,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 4.31,
+      "light_lux": 61270,
+      "air_quality_index": 339,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 34,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 41.0,
+      "humidity_percent": 92.67,
+      "pressure_hpa": 971.84,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 3.62,
+      "light_lux": 71411,
+      "air_quality_index": 347,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 35,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.83,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 78.11,
+      "rainfall_mm": 20.43,
+      "light_lux": 37107,
+      "air_quality_index": 348,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 36,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 39.91,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 971.67,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 13.9,
+      "light_lux": 35027,
+      "air_quality_index": 354,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 37,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 39.22,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 77.85,
+      "rainfall_mm": 27.97,
+      "light_lux": 37966,
+      "air_quality_index": 354,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Heavy Rainfall",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 38,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 38.48,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.18,
+      "wind_speed_kmph": 78.58,
+      "rainfall_mm": 17.37,
+      "light_lux": 41775,
+      "air_quality_index": 350,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 39,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 38.9,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 79.61,
+      "rainfall_mm": 28.83,
+      "light_lux": 35608,
+      "air_quality_index": 354,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Heavy Rainfall",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 40,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.95,
+      "humidity_percent": 93.92,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 18.4,
+      "light_lux": 39138,
+      "air_quality_index": 356,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 41,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.11,
+      "humidity_percent": 93.05,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 78.18,
+      "rainfall_mm": 11.79,
+      "light_lux": 41564,
+      "air_quality_index": 365,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 42,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 36.83,
+      "humidity_percent": 92.79,
+      "pressure_hpa": 970.45,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 9.23,
+      "light_lux": 62648,
+      "air_quality_index": 366,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 43,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.21,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 77.96,
+      "rainfall_mm": 23.64,
+      "light_lux": 39385,
+      "air_quality_index": 370,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 44,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.67,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 13.99,
+      "light_lux": 48930,
+      "air_quality_index": 375,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 45,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.16,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 971.82,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 9.97,
+      "light_lux": 68674,
+      "air_quality_index": 368,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 46,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 36.35,
+      "humidity_percent": 94.01,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 78.93,
+      "rainfall_mm": 6.02,
+      "light_lux": 58137,
+      "air_quality_index": 364,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 47,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 36.19,
+      "humidity_percent": 92.38,
+      "pressure_hpa": 970.46,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 5.37,
+      "light_lux": 61241,
+      "air_quality_index": 369,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 48,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 35.49,
+      "humidity_percent": 90.66,
+      "pressure_hpa": 970.96,
+      "wind_speed_kmph": 78.98,
+      "rainfall_mm": 3.43,
+      "light_lux": 60759,
+      "air_quality_index": 376,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 49,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 35.05,
+      "humidity_percent": 90.24,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 3.28,
+      "light_lux": 71372,
+      "air_quality_index": 448,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 50,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 34.28,
+      "humidity_percent": 89.55,
+      "pressure_hpa": 970.88,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 2.36,
+      "light_lux": 59052,
+      "air_quality_index": 446,
+      "alerts": [
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 51,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 34.47,
+      "humidity_percent": 87.83,
+      "pressure_hpa": 971.98,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 3.0,
+      "light_lux": 60333,
+      "air_quality_index": 449,
+      "alerts": [
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 52,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 34.97,
+      "humidity_percent": 88.6,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 79.81,
+      "rainfall_mm": 3.94,
+      "light_lux": 75656,
+      "air_quality_index": 444,
+      "alerts": [
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 53,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 35.3,
+      "humidity_percent": 88.78,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 79.13,
+      "rainfall_mm": 4.48,
+      "light_lux": 85267,
+      "air_quality_index": 446,
+      "alerts": [
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 54,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 35.9,
+      "humidity_percent": 87.98,
+      "pressure_hpa": 971.89,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 3.34,
+      "light_lux": 79470,
+      "air_quality_index": 450,
+      "alerts": [
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 55,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 35.9,
+      "humidity_percent": 88.71,
+      "pressure_hpa": 971.78,
+      "wind_speed_kmph": 79.79,
+      "rainfall_mm": 2.89,
+      "light_lux": 90808,
+      "air_quality_index": 450,
+      "alerts": [
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 56,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 35.6,
+      "humidity_percent": 88.86,
+      "pressure_hpa": 972.08,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 3.53,
+      "light_lux": 89748,
+      "air_quality_index": 451,
+      "alerts": [
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 57,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 35.6,
+      "humidity_percent": 91.27,
+      "pressure_hpa": 970.49,
+      "wind_speed_kmph": 77.81,
+      "rainfall_mm": 3.83,
+      "light_lux": 85052,
+      "air_quality_index": 455,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 58,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 36.07,
+      "humidity_percent": 91.66,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 75.37,
+      "rainfall_mm": 3.04,
+      "light_lux": 97038,
+      "air_quality_index": 456,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 59,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 36.41,
+      "humidity_percent": 90.88,
+      "pressure_hpa": 970.37,
+      "wind_speed_kmph": 78.86,
+      "rainfall_mm": 2.91,
+      "light_lux": 93911,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 60,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.11,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 19.91,
+      "light_lux": 84428,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 61,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 36.72,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 971.23,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 12.48,
+      "light_lux": 77912,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 62,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.75,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 972.66,
+      "wind_speed_kmph": 77.6,
+      "rainfall_mm": 9.42,
+      "light_lux": 98602,
+      "air_quality_index": 498,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 63,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.71,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 75.96,
+      "rainfall_mm": 25.27,
+      "light_lux": 73128,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Heavy Rainfall",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 64,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 37.88,
+      "humidity_percent": 94.68,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 79.01,
+      "rainfall_mm": 13.9,
+      "light_lux": 77289,
+      "air_quality_index": 499,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 65,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 38.75,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 26.01,
+      "light_lux": 82411,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Heavy Rainfall",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 66,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 38.37,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.67,
+      "wind_speed_kmph": 78.87,
+      "rainfall_mm": 15.18,
+      "light_lux": 75674,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 67,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 38.44,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 79.29,
+      "rainfall_mm": 26.4,
+      "light_lux": 69142,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Heavy Rainfall",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 68,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 39.26,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 79.38,
+      "rainfall_mm": 32.95,
+      "light_lux": 62857,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Heavy Rainfall",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 69,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 39.95,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 77.0,
+      "rainfall_mm": 18.27,
+      "light_lux": 70965,
+      "air_quality_index": 495,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 70,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.17,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.65,
+      "wind_speed_kmph": 78.91,
+      "rainfall_mm": 12.58,
+      "light_lux": 72061,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 71,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.76,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 972.64,
+      "wind_speed_kmph": 77.97,
+      "rainfall_mm": 6.98,
+      "light_lux": 84764,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 72,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.34,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 972.9,
+      "wind_speed_kmph": 78.18,
+      "rainfall_mm": 6.37,
+      "light_lux": 71346,
+      "air_quality_index": 497,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 73,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.45,
+      "humidity_percent": 94.59,
+      "pressure_hpa": 971.78,
+      "wind_speed_kmph": 78.28,
+      "rainfall_mm": 3.77,
+      "light_lux": 76114,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 74,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.34,
+      "humidity_percent": 93.34,
+      "pressure_hpa": 970.41,
+      "wind_speed_kmph": 75.55,
+      "rainfall_mm": 2.27,
+      "light_lux": 70905,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 75,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.42,
+      "humidity_percent": 93.15,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 76.79,
+      "rainfall_mm": 2.03,
+      "light_lux": 65559,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 76,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 39.74,
+      "humidity_percent": 93.22,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 79.28,
+      "rainfall_mm": 3.18,
+      "light_lux": 69145,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 77,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 39.69,
+      "humidity_percent": 95.0,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 78.25,
+      "rainfall_mm": 3.4,
+      "light_lux": 59620,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 78,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 40.07,
+      "humidity_percent": 93.23,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 4.27,
+      "light_lux": 58438,
+      "air_quality_index": 500,
+      "alerts": [
+        "High Temperature",
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 79,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 39.24,
+      "humidity_percent": 94.71,
+      "pressure_hpa": 970.83,
+      "wind_speed_kmph": 80.0,
+      "rainfall_mm": 4.91,
+      "light_lux": 57436,
+      "air_quality_index": 499,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    },
+    {
+      "id": 80,
+      "timestamp": "2026-05-19T15:58:28+00:00",
+      "device_id": "SIM-WEATHER-001",
+      "temperature_c": 38.99,
+      "humidity_percent": 93.02,
+      "pressure_hpa": 970.0,
+      "wind_speed_kmph": 79.1,
+      "rainfall_mm": 4.78,
+      "light_lux": 72230,
+      "air_quality_index": 497,
+      "alerts": [
+        "High Humidity",
+        "Low Pressure",
+        "High Wind",
+        "Poor Air Quality"
+      ]
+    }
+  ]
+}
