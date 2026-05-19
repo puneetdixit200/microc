@@ -27,9 +27,17 @@ microc/
     test_simulator.py                 Simulator tests
     test_storage.py                   Storage tests
   docs/images/                        Simulated output screenshots
+  docs/PITCH_GUIDE.md                 Presentation and project pitch help
+  docs/PROJECT_QA.md                  Viva questions and answers
   REPORT.md                           Full mini-project report
   requirements.txt                    Python dependencies
 ```
+
+## Documentation For Presentation
+
+- [Full project report](REPORT.md)
+- [Project understanding and pitch guide](docs/PITCH_GUIDE.md)
+- [Project questions and answers](docs/PROJECT_QA.md)
 
 ## Requirements
 
@@ -139,4 +147,3 @@ python run_simulation.py --samples 50 --interval 0 --clear
 ## Mini Project Title
 
 IoT Based Weather Monitoring System Using Software Simulation
-
